@@ -25,7 +25,7 @@ It creates the following workspace and starter project files:
 * in _app.component.html_ change template e.g. replace contents with `<h1>{{title}}</h1>`
 * in _style.css_ change code to 
 
-
+***
 > /* Application-wide Styles */
 > h1 {
 >   color: #369;
