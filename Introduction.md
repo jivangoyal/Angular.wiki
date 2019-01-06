@@ -19,4 +19,4 @@ It creates the following workspace and starter project files:
 `cd angular-tour-of-heroes`
 `ng serve --open`
 
-5. navigate to the src/app
+### 5. navigate to the src/app
