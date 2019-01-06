@@ -22,6 +22,7 @@ It creates the following workspace and starter project files:
 ### 5. navigate to the src/app, 
 
 * in _app.component.ts_ change title
+* in _app.component.spec.ts_ no change
 * in _app.component.html_ change template e.g. replace contents with `<h1>{{title}}</h1>`
 * in _style.css_ change code to 
 
