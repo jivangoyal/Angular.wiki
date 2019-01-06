@@ -26,8 +26,42 @@ It creates the following workspace and starter project files:
 * in _style.css_ change code to 
 
 ***
-<script src="https://gist.github.com/jivangoyal/867865762bf9a9bc48e4aa030883cd15.js"></script>
+```
+/* Application-wide Styles */
+h1 {
+  color: #369;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 250%;
+}
+h2, h3 {
+  color: #444;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: lighter;
+}
+body {
+  margin: 2em;
+}
+body, input[type="text"], button {
+  color: #888;
+  font-family: Cambria, Georgia;
+}
+/* everywhere else */
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+```
 ***
+### 6. Create the heroes component
+```
+ng generate component heroes
+```
+It creates a new folder `src/app/heroes/`, and generates the three files of the HeroesComponent.
+
+1. selector— the component's CSS element selector                : heroes.component.css
+2. templateUrl— the location of the component's template file.   : heroes.component.html
+3. styleUrls— the location of the component's private specs.     : heroes.component.spec.ts
+4. styleUrls— the location of the component's private CSS styles.: heroes.component.ts
+
 
 
 
