@@ -45,9 +45,9 @@ It creates the following workspace and starter project files:
 >   font-family: Cambria, Georgia;
 > }
 > /* everywhere else */
-> * {
+> `* {
 >   font-family: Arial, Helvetica, sans-serif;
-> }
+> }`
 ***
 
 
