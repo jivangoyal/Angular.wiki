@@ -24,28 +24,29 @@ It creates the following workspace and starter project files:
 * in _app.component.ts_ change title
 * in _app.component.html_ change template e.g. replace contents with `<h1>{{title}}</h1>`
 * in _style.css_ change code to 
-`
-/* Application-wide Styles */
-h1 {
-  color: #369;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 250%;
-}
-h2, h3 {
-  color: #444;
-  font-family: Arial, Helvetica, sans-serif;
-  font-weight: lighter;
-}
-body {
-  margin: 2em;
-}
-body, input[type="text"], button {
-  color: #888;
-  font-family: Cambria, Georgia;
-}
-/* everywhere else */
-* {
-  font-family: Arial, Helvetica, sans-serif;
-}`
+
+
+`/* Application-wide Styles */`
+`h1 {`
+  `color: #369;`
+  `font-family: Arial, Helvetica, sans-serif;`
+  `font-size: 250%;`
+`}`
+`h2, h3 {`
+  `color: #444;`
+  `font-family: Arial, Helvetica, sans-serif;`
+  `font-weight: lighter;`
+`}`
+`body {`
+  `margin: 2em;`
+`}`
+`body, input[type="text"], button {`
+  `color: #888;`
+  `font-family: Cambria, Georgia;`
+`}`
+`/* everywhere else */`
+`* {`
+  `font-family: Arial, Helvetica, sans-serif;`
+`}`
 
 
