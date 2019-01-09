@@ -124,6 +124,15 @@ export class HeroesComponent implements OnInit {
 
 }
 ```
+
+Create `src/app/hero.ts`
+```javascript 
+export class Hero {
+  id: number;
+  name: string;
+}
+```
+
 ### 7. Component usage
 To display the HeroesComponent, it must be added to the template of the shell AppComponent. 
 1. app-heroes is the [element selector](https://angular.io/tutorial/toh-pt1#selector), So add an <app-heroes> element to the AppComponent template file `src/app/app.component.html`, just below the title.
