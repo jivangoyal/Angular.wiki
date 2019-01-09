@@ -67,14 +67,54 @@ change contents to
 ```
 
 3. styleUrls— the location of the component's private specs.     : heroes.component.spec.ts
-
-change property
-```javascript
-hero = 'Windstorm';
-```
-
 4. styleUrls— the location of the component's private CSS styles.: heroes.component.ts
 
+change property
+example 1
+```javascript
+
+import { Component, OnInit } from '@angular/core';
+import { Hero } from '../hero';
+
+@Component({
+  selector: 'app-heroes',
+  templateUrl: './heroes.component.html',
+  styleUrls: ['./heroes.component.css']
+})
+export class HeroesComponent implements OnInit {
+  hero = 'Windstorm';
+
+  constructor() { }
+
+  ngOnInit() {
+  }
+
+}
+```
+
+example 2
+```javascript
+import { Component, OnInit } from '@angular/core';
+import { Hero } from '../hero';
+
+@Component({
+  selector: 'app-heroes',
+  templateUrl: './heroes.component.html',
+  styleUrls: ['./heroes.component.css']
+})
+export class HeroesComponent implements OnInit {
+  hero: Hero = {
+    id: 1,
+    name: 'Windstorm'
+  };
+
+  constructor() { }
+
+  ngOnInit() {
+  }
+
+}
+```
 ### 7. Component usage
 To display the HeroesComponent, it must be added to the template of the shell AppComponent. 
 1. app-heroes is the [element selector](https://angular.io/tutorial/toh-pt1#selector), So add an <app-heroes> element to the AppComponent template file `src/app/app.component.html`, just below the title.
