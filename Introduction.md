@@ -62,8 +62,17 @@ It creates a new folder `src/app/heroes/`, and generates the three files of the 
 2. templateUrl— the location of the component's template file.   : heroes.component.html
 
 change contents to
+
+example 1
 ```html
 {{hero}}
+```
+
+example 2
+```html
+<h2>{{hero.name}} Details</h2>
+<div><span>id: </span>{{hero.id}}</div>
+<div><span>name: </span>{{hero.name}}</div>
 ```
 
 3. styleUrls— the location of the component's private specs.     : heroes.component.spec.ts
