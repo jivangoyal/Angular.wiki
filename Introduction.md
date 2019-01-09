@@ -52,7 +52,7 @@ body, input[type="text"], button {
 }
 ```
 ***
-### 6. Create the heroes component
+### 6. Component creation: heroes component
 ```
 ng generate component heroes
 ```
@@ -60,9 +60,25 @@ It creates a new folder `src/app/heroes/`, and generates the three files of the 
 
 1. selector— the component's CSS element selector                : heroes.component.css
 2. templateUrl— the location of the component's template file.   : heroes.component.html
+
+change contents to
+```html
+{{hero}}
+```
+
 3. styleUrls— the location of the component's private specs.     : heroes.component.spec.ts
+
+change property
+```javascript
+hero = 'Windstorm';
+```
+
 4. styleUrls— the location of the component's private CSS styles.: heroes.component.ts
 
-
-
-
+### 7. Component usage
+To display the HeroesComponent, it must be added to the template of the shell AppComponent. 
+1. app-heroes is the [element selector](https://angular.io/tutorial/toh-pt1#selector), So add an <app-heroes> element to the AppComponent template file `src/app/app.component.html`, just below the title.
+```html
+<h1>{{title}}</h1>
+<app-heroes></app-heroes>
+```
