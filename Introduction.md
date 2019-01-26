@@ -1,10 +1,19 @@
-### 1. Create a project folder
+- Install NodeJS and NPM from https://nodejs.org/en/download/.
+- npm install : executed in root folder containing package.json to install required packages
+- npm start   :  executed in project root to start the application
 
-### 2. In VS Code, go to
+# Angular CLI
+### 1. Install NodeJS and NPM from https://nodejs.org/en/download/.
+
+### 2. Install Angular CLI by running npm install -g @angular/cli
+
+### 3. Create a project folder
+
+### 4. In VS Code, go to
 
 `View -> Terminal or Alt+F12`
 
-### 3. In the terminal, create a new workspace (installs the necessary Angular npm packages and other dependencies) 
+### 5. In the terminal, create a new workspace (installs the necessary Angular npm packages and other dependencies) 
 
 `ng new angular-tour-of-heroes`
 
@@ -14,12 +23,17 @@ It creates the following workspace and starter project files:
 * An end-to-end test project (in the e2e subfolder).
 * Related configuration files.
 
-### 4. Serve the application
+### 6. Install all required npm packages by running npm install from the command line in the project root folder (where the package.json is located).
+
+### 7. Start the application by running the command line in the project root folder.
 
 `cd angular-tour-of-heroes`
 `ng serve --open`
 
-### 5. navigate to the src/app, 
+Your browser should automatically open at http://localhost:4200 with the demo Angular 7 login page displayed.
+
+## More changes
+### 8. navigate to the src/app, 
 
 * in _app.component.ts_ change title
 * in _app.component.spec.ts_ no change
